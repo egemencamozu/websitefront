@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "name": "Personal Blog",
+        "date": "2025-01-08",
+        "tech": "Angular, Node.js",
+        "link": "/projects",
+        "image": "/assets/images/project-placeholder.png"
+    }
+]

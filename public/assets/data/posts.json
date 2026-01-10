@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "title": "Merhaba Dünya!",
+        "date": "2025-01-08",
+        "content": "Bu benim ilk blog yazım. Kişisel blog siteme hoş geldiniz!",
+        "link": "/blog/1",
+        "image": "/assets/images/blog-placeholder.png"
+    }
+]
