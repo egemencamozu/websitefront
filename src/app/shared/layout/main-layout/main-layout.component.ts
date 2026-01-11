@@ -15,17 +15,7 @@ import { routeAnimations } from '../../animations/route-animations';
   animations: [routeAnimations]
 })
 export class MainLayoutComponent {
-  isTransitioning = false;
-
   prepareRoute(outlet: RouterOutlet) {
     return outlet && outlet.activatedRouteData && outlet.activatedRouteData['animation'];
-  }
-
-  onAnimationStart(event: any) {
-    this.isTransitioning = true;
-  }
-
-  onAnimationDone(event: any) {
-    this.isTransitioning = false;
   }
 }

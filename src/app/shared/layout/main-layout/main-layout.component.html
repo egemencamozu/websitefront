@@ -1,8 +1,7 @@
 <app-navbar></app-navbar>
 
-<div class="main-content" [@routeAnimations]="prepareRoute(outlet)" (@routeAnimations.start)="onAnimationStart($event)"
-  (@routeAnimations.done)="onAnimationDone($event)">
+<div class="main-content" [@routeAnimations]="prepareRoute(outlet)">
   <router-outlet #outlet="outlet"></router-outlet>
 </div>
 
-<app-footbar *ngIf="!isTransitioning"></app-footbar>
+<app-footbar></app-footbar>
